@@ -73,7 +73,7 @@ func reset() -> void:
 	is_alive = true
 	velocity = Vector2.ZERO
 	position = screensize/2
-	sprite.play("idle")
+	sprite.call_deferred("play", "idle")
 	hitbox.call_deferred("set_disabled", false)
 	gravity = gravity_power
 
