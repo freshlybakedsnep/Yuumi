@@ -34,7 +34,8 @@ func spell_prep() -> void:
 	$Warning.play()
 	spell.parse(bird)
 	spell.randomize_firing_position(left, right, ground, sky)
-	spell.bird_hit.connect(func(x, y, z): bird_hit.emit(x, y, z))
+	if spell.bird_hit.get_connections().is_empty():
+		spell.bird_hit.connect(func(x, y, z): bird_hit.emit(x, y, z))
 	spell.fire()
 	await spell.finished
 	if game_started: 
