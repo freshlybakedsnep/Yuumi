@@ -13,10 +13,14 @@ A 2D Godot prototype that takes Flappy Bird and adds combat hazards. The player 
 | Start / Flap | `Space` |
 | Restart after game over | `F` |
  
-## 📸 Screenshots
-![Main Menu](screenshots/intro.jpg)
-![Gameplay](screenshots/gameplay.jpg)
-![Game Over](screenshots/game_over.jpg)
+## 📸 Gameplay
+![Title](.media/title.GIF)
+
+![Normal](.media/play.GIF)
+
+![Downed](.media/down.GIF)
+
+![Dead](.media/dead.GIF)
 
 ## 🎯 Features
 - Flap-based movement with health and slow regeneration.
@@ -39,7 +43,7 @@ assets/        Sprites, audio, fonts and background
 obstacles/     Projectiles, spells and spawners
 scenes/        Main, bird, ground and UI scenes
 scripts/       Main loop, bird, ground and UI logic
-screenshots/   README images
+.media/        README GIFs
 ```
 
 ## 🐞 Known Issues
